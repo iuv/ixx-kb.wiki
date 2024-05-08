@@ -97,7 +97,7 @@ west build -d build/right -b nice_nano_v2 -- -DSHIELD=kyria_right
 
 找到这两个文件分别右键下载到本地（记得改名区分left、right)
 
-然后将nrfmicro主板使用数据线连接电脑快速短接nrfmicro的RAW和RST两次，触发键盘刷机，进入u盘状态，将对应的zmk.uf2 直接拖进u盘，写入完成后会自动弹出，重新插拨一下就可以测试按键了
+然后将nrfmicro主板使用数据线连接电脑快速短接nrfmicro的GND和RST两次，触发键盘刷机，进入u盘状态，将对应的zmk.uf2 直接拖进u盘，写入完成后会自动弹出，重新插拨一下就可以测试按键了
 
 # 一些问题
 
